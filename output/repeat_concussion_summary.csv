@@ -1,0 +1,12 @@
+Athletes by concussion count
+n_concussions,n_athletes,pct_athletes
+0,166,83.0%
+1,24,12.0%
+2,7,3.5%
+3+,3,1.5%
+
+Severity escalation by concussion number
+concussion_number,n,mean_scat5,mean_days_out
+1st,34,21.0,9.3
+2nd,10,28.4,11.3
+3rd+,10,50.7,20.1

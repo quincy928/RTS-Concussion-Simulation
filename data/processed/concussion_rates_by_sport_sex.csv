@@ -1,0 +1,15 @@
+sport,sex,overall_rate_per_1000_AE,game_rate_per_1000_AE,practice_rate_per_1000_AE
+Baseball,M,0.09,0.16,0.04
+Softball,F,0.26,0.42,0.18
+Basketball,M,0.38,0.53,0.34
+Basketball,F,0.53,1.00,0.39
+Soccer,M,0.26,0.67,0.14
+Soccer,F,0.54,1.65,0.18
+Flag Football,M,0.32,0.60,0.24
+Flag Football,F,0.535,1.325,0.285
+Lacrosse,M,0.30,0.91,0.19
+Lacrosse,F,0.45,1.28,0.25
+Hockey,M,0.74,2.40,0.20
+Hockey,F,0.78,2.11,0.31
+Rugby,M,2.50,6.25,1.00
+Rugby,F,2.50,6.25,1.00
